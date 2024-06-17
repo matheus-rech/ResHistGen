@@ -1,0 +1,45 @@
+***********************************************************************************
+***                               Match*Pro 2.4.4                               ***
+***********************************************************************************
+The linkage session began on Fri, May 10, 2024, 01:14:18 PM.
+
+Creating the temporary database ... DONE!
+
+Counting records in File #1 ... scanned 9,029 records (0.98 MB).
+
+Building the frequency table ... DONE!
+Searching for matches ... DONE!
+Saving File #1 data ... DONE!
+Saving File #2 data ... DONE!
+Counting the number of links for each record and ID ... DONE!
+
+Summary of Blocking Parameters:
+
+1 key combinations were generated (keys = 2, sensitivity = 2).
+63,147 record comparisons were made.
+81,522,841 comparisons would have been made without blocking.
+Blocking reduced the number of comparisons by 99.92254073%.
+
+Summary of Matching Parameters:
+#-----------------------------------------------------------------#
+| Set     m-Prob     u-Prob      Agree   Disagree Comparator      |
+| --- ---------- ---------- ---------- ---------- --------------- |
+| 01  0.40000000 0.00025243   10.62989   -0.73660 Street Address  |
+| 02  0.95000000 0.00760784    6.96430   -4.31091 Winkler         |
+| 03  0.95000000 0.55312161    0.78033   -3.15988 Exact           |
+| 04  0.40000000 0.00120166    8.37882   -0.73523 Postal Code     |
+| 05  0.80000000 0.00027373   11.51305   -2.32153 Geocode         |
+#-----------------------------------------------------------------#
+
+8,418 pairs scored within the cutoff range.
+
+Classifying record pairs ... DONE!
+8,374 pairs were classified as matches based on the match classification filter logic.
+44 pairs were classified as uncertain based on the uncertain classification filter logic.
+0 pairs were classified as non-matches for not satisfying the uncertain classification filter logic.
+
+Finalizing the results of the session ...  DONE!
+Creating the results file ...  DONE!
+
+The linkage session completed on Fri, May 10, 2024, 01:14:39 PM.
+The total runtime was 00:00:21.

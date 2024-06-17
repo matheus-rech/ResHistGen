@@ -1,0 +1,347 @@
+{
+  "matchproVersion" : "2.4.4",
+  "configurationVersion" : 4,
+  "linkageId" : -1739006749,
+  "linkageMode" : 2,
+  "sourcePath" : "C:\\Work\\ResHist\\DemoCohort\\MatchPro_Stuff\\AddrMatch_Config.mplc",
+  "file1Specification" : {
+    "dateFormat" : 100,
+    "delimiter" : "\t",
+    "description" : "Tab-delimited, No text qualifier, File has headers",
+    "fieldSpecifications" : [ {
+      "tableName" : 2,
+      "fieldName" : "PersID",
+      "startPosition" : 1,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "AddrID",
+      "startPosition" : 2,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "StreetNum",
+      "startPosition" : 3,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "StreetName",
+      "startPosition" : 4,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "AddrStreet",
+      "startPosition" : 5,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "AddrCity",
+      "startPosition" : 6,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "AddrSt",
+      "startPosition" : 7,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "AddrZIP",
+      "startPosition" : 8,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "GeocodeLevel",
+      "startPosition" : 9,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 2,
+      "fieldName" : "LatLon",
+      "startPosition" : 10,
+      "width" : 255,
+      "dataType" : 3
+    } ],
+    "filePath" : "C:\\Work\\ResHist\\DemoCohort\\MatchPro_Stuff\\Addrs_All.txt",
+    "fileType" : 200,
+    "fileHasHeaders" : true,
+    "idFieldName" : "AddrID",
+    "initializationErrors" : [ ],
+    "privateKeyPath" : "",
+    "recordIdFieldName" : "",
+    "textQualifier" : "",
+    "treatConsecutiveDelimitersAsOne" : false,
+    "xmlUserDictionaries" : [ ],
+    "xmlVersion" : ""
+  },
+  "file1InputFilter" : {
+    "id" : 0,
+    "owner" : "",
+    "description" : "Input File 1",
+    "filterRoot" : {
+      "logicGate" : 1,
+      "isNegated" : false,
+      "filterCriteria" : [ ],
+      "filterNodes" : [ ]
+    }
+  },
+  "file2Specification" : {
+    "dateFormat" : 100,
+    "delimiter" : "\t",
+    "description" : "Tab-delimited, No text qualifier, File has headers",
+    "fieldSpecifications" : [ {
+      "tableName" : 3,
+      "fieldName" : "PersID",
+      "startPosition" : 1,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "AddrID",
+      "startPosition" : 2,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "StreetNum",
+      "startPosition" : 3,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "StreetName",
+      "startPosition" : 4,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "AddrStreet",
+      "startPosition" : 5,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "AddrCity",
+      "startPosition" : 6,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "AddrSt",
+      "startPosition" : 7,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "AddrZIP",
+      "startPosition" : 8,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "GeocodeLevel",
+      "startPosition" : 9,
+      "width" : 255,
+      "dataType" : 3
+    }, {
+      "tableName" : 3,
+      "fieldName" : "LatLon",
+      "startPosition" : 10,
+      "width" : 255,
+      "dataType" : 3
+    } ],
+    "filePath" : "C:\\Work\\ResHist\\DemoCohort\\MatchPro_Stuff\\Addrs_All.txt",
+    "fileType" : 200,
+    "fileHasHeaders" : true,
+    "idFieldName" : "AddrID",
+    "initializationErrors" : [ ],
+    "privateKeyPath" : "",
+    "recordIdFieldName" : "",
+    "textQualifier" : "",
+    "treatConsecutiveDelimitersAsOne" : false,
+    "xmlUserDictionaries" : [ ],
+    "xmlVersion" : ""
+  },
+  "file2InputFilter" : {
+    "id" : 0,
+    "owner" : "",
+    "description" : "Input File 2",
+    "filterRoot" : {
+      "logicGate" : 1,
+      "isNegated" : false,
+      "filterCriteria" : [ ],
+      "filterNodes" : [ ]
+    }
+  },
+  "matchingParameters" : [ {
+    "parameterIndex" : 1,
+    "file1Fields" : [ "AddrStreet" ],
+    "file2Fields" : [ "AddrStreet" ],
+    "file1Unknowns" : [ ],
+    "file2Unknowns" : [ ],
+    "comparator" : 925,
+    "thresholdType" : 2,
+    "threshold" : 0.75,
+    "mProbability" : 0.4,
+    "scoringMode" : 200,
+    "scoringMethod" : 200
+  }, {
+    "parameterIndex" : 2,
+    "file1Fields" : [ "AddrCity" ],
+    "file2Fields" : [ "AddrCity" ],
+    "file1Unknowns" : [ ],
+    "file2Unknowns" : [ ],
+    "comparator" : 1000,
+    "thresholdType" : 2,
+    "threshold" : 0.8,
+    "mProbability" : 0.95,
+    "scoringMode" : 200,
+    "scoringMethod" : 200
+  }, {
+    "parameterIndex" : 3,
+    "file1Fields" : [ "AddrSt" ],
+    "file2Fields" : [ "AddrSt" ],
+    "file1Unknowns" : [ ],
+    "file2Unknowns" : [ ],
+    "comparator" : 200,
+    "thresholdType" : 2,
+    "threshold" : 1.0,
+    "mProbability" : 0.95,
+    "scoringMode" : 200,
+    "scoringMethod" : 200
+  }, {
+    "parameterIndex" : 4,
+    "file1Fields" : [ "AddrZIP" ],
+    "file2Fields" : [ "AddrZIP" ],
+    "file1Unknowns" : [ ],
+    "file2Unknowns" : [ ],
+    "comparator" : 850,
+    "thresholdType" : 2,
+    "threshold" : 0.78,
+    "mProbability" : 0.4,
+    "scoringMode" : 200,
+    "scoringMethod" : 200
+  }, {
+    "parameterIndex" : 5,
+    "file1Fields" : [ "LatLon" ],
+    "file2Fields" : [ "LatLon" ],
+    "file1Unknowns" : [ ],
+    "file2Unknowns" : [ ],
+    "comparator" : 325,
+    "thresholdType" : 1,
+    "threshold" : 0.9900990099009901,
+    "mProbability" : 0.8,
+    "scoringMode" : 200,
+    "scoringMethod" : 200
+  } ],
+  "blockingParameters" : [ {
+    "parameterIndex" : 1,
+    "file1Fields" : [ "PersID" ],
+    "file2Fields" : [ "PersID" ],
+    "blockingStrategy" : 400
+  }, {
+    "parameterIndex" : 2,
+    "file1Fields" : [ "AddrSt" ],
+    "file2Fields" : [ "AddrSt" ],
+    "blockingStrategy" : 400
+  } ],
+  "matchClassificationFilter" : {
+    "id" : 0,
+    "owner" : "",
+    "description" : "Match Classification",
+    "filterRoot" : {
+      "logicGate" : 1,
+      "isNegated" : false,
+      "filterCriteria" : [ {
+        "sqlString" : "\"Results\".\"Total Score\" >= ?",
+        "field" : {
+          "tableName" : 0,
+          "fieldName" : "Total Score",
+          "startPosition" : 4,
+          "width" : 1,
+          "dataType" : 1
+        },
+        "rhsSpecification" : null,
+        "sqlParameter" : 16.0,
+        "rhsDataType" : 1,
+        "description" : "Results Total Score is greater / equal to 16.0.",
+        "isNegated" : false,
+        "excludesBlankValues" : false,
+        "operator" : 5
+      } ],
+      "filterNodes" : [ ]
+    }
+  },
+  "manualReviewClassificationFilter" : {
+    "id" : 0,
+    "owner" : "",
+    "description" : "Uncertain Classification",
+    "filterRoot" : {
+      "logicGate" : 1,
+      "isNegated" : false,
+      "filterCriteria" : [ {
+        "sqlString" : "\"Results\".\"Total Score\" >= ?",
+        "field" : {
+          "tableName" : 0,
+          "fieldName" : "Total Score",
+          "startPosition" : 4,
+          "width" : 1,
+          "dataType" : 1
+        },
+        "rhsSpecification" : null,
+        "sqlParameter" : 12.0,
+        "rhsDataType" : 1,
+        "description" : "Results Total Score is greater / equal to 12.0.",
+        "isNegated" : false,
+        "excludesBlankValues" : false,
+        "operator" : 5
+      }, {
+        "sqlString" : "\"Results\".\"Total Score\" < ?",
+        "field" : {
+          "tableName" : 0,
+          "fieldName" : "Total Score",
+          "startPosition" : 4,
+          "width" : 1,
+          "dataType" : 1
+        },
+        "rhsSpecification" : null,
+        "sqlParameter" : 16.0,
+        "rhsDataType" : 1,
+        "description" : "Results Total Score is less than 16.0.",
+        "isNegated" : false,
+        "excludesBlankValues" : false,
+        "operator" : 2
+      } ],
+      "filterNodes" : [ ]
+    }
+  },
+  "file1NonMatchPath" : "",
+  "file2NonMatchPath" : "",
+  "resultsFilePath" : "C:\\Work\\ResHist\\DemoCohort\\MatchPro_Stuff\\AddrMatch_Results.mplr",
+  "linkageOptions" : {
+    "adjustCutoff" : 2,
+    "adjustCutoff-DesiredPPV" : 0.75,
+    "adjustCutoff-ExpectedPercentage" : 0.6,
+    "bestMatch" : 0,
+    "blockingSensitivity" : 2,
+    "deduplicationLevel" : 1,
+    "em" : 2,
+    "em-PosteriorProbabilityOfAMatch" : 0.98,
+    "em-ClassifyMatches" : 1,
+    "lowerCutoff" : 8.0,
+    "password" : "",
+    "passwordAgain" : "",
+    "reverseBlocking" : 2,
+    "shuffleNames" : 1,
+    "shuffleNames-CertaintyLevel" : 0.87,
+    "upperCutoff" : 2.147483647E9,
+    "valueSpecificWeighting" : 0
+  }
+}
